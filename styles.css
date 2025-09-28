@@ -1,3 +1,16 @@
-h1{
-    color: orchid;
+h1 {
+  color: orchid;
+  margin-bottom: 0px;
+}
+
+.sub {
+    color: goldenrod;
+    margin-top: 0px;
+}
+
+.about {
+  background-color: antiquewhite;
+  color: black;
+  font-size: 17px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 }
