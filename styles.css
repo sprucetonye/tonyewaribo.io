@@ -1,3 +1,12 @@
+a{
+    color: brown;
+    font-size: 19px;
+    margin: 12px;
+    padding: 9px;
+    list-style-type: none;
+    text-decoration: none;
+}
+
 h1 {
   color: orchid;
   margin-bottom: 0px;
@@ -14,3 +23,5 @@ h1 {
   font-size: 17px;
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 }
+
+
